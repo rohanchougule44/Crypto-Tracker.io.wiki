@@ -1,0 +1,2 @@
+Crypto tracker app is built using HTML, CSS, and JavaScript, providing users with real-time data on cryptocurrency prices. It features a clean interface displaying the latest values of various cryptocurrencies. Users can search for specific coins and track their performance over time. The app ensures a responsive design, making it accessible across different devices.
+<img width="1436" alt="Screenshot 2024-09-24 at 2 05 48 PM" src="https://github.com/user-attachments/assets/786e335e-b65d-4957-8ff0-9b21bd72a4bd">
